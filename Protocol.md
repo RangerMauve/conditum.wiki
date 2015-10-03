@@ -7,4 +7,4 @@ The transport between the peers can be anything that facilitates duplex communic
 ## Encoding
 The data going down the wire is using the [json-rpc 2.0](http://www.jsonrpc.org/specification) protocol paired with [Line Delimited JSON](http://dataprotocols.org/ndjson/). The reason for using these two standards is to enable implementations to easily reuse existing code when they can. JSON RPC supports calling methods as well as posting notifications. This allows peers to subscribe to keys from each other and then use notifications for publishing updates to those keys. Using lines for delimiting calls makes parsing of the calls a lot more simple since it's trivial to split up input by newlines in most environments.
 
-TODO: Specify what JSON RPC calls and notifications exist
+**TODO: Specify what JSON RPC calls and notifications exist.**
