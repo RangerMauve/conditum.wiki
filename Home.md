@@ -1,0 +1,1 @@
+Resources will be posted here for explaining the philosophy behind the library, and how it is implemented so that the reference implementation will be easy to translate to other languages.
