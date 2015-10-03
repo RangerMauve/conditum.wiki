@@ -10,4 +10,4 @@ Values will be sent over the wire as Unicode (utf-8) strings, but it is up to th
 ## Namespacing
 Since the storage is likely to be based around LevelDB, any patterns for namespacing for it will also apply to namespacing in Conditum. An excellent gist on how one should namespace can be found [here](https://gist.github.com/hij1nx/5730859). The summary is that you should characters closer to the start, or end, of the ASCII range for separating sections and for doing range queries. `~` appears to be a pretty good choice for this.
 
-TODO: More notes on how to store timestamps and what LevelDB operations are needed.
+**TODO: More notes on how to store timestamps and what LevelDB operations are needed.**
